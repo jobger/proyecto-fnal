@@ -14,8 +14,8 @@ body {
   line-height: 1.5;
   font-size: 1.6rem;
 
-  background: #6e5a8e;
-  color: #f5f0e6;
+  background: #7c4578;
+  color: #ebd3df;
 
   display: flex;
   flex-direction: column;
@@ -39,22 +39,22 @@ section {
 }
 
 h1 {
-  color: #ffd166;
+  color: #8266ff;
   font-size: 3rem;
   font-weight: 800;
   line-height: 1.15;
 }
 
 h2 {
-  color: #fff7fb;
+  color: #372477;
   font-size: 2.4rem;
   font-weight: 700;
   line-height: 1.2;
 }
 
 .btn {
-  background: #ffd166;
-  color: #2a1e35;
+  background: #fcff66;
+  color: #6b379c;
   border: none;
   font-size: 1.6rem;
   font-weight: bold;
@@ -64,7 +64,7 @@ h2 {
 
 header,
 footer {
-  background: #6e5a8e;
+  background: #663162;
   color: #f5f0e6;
   width: 100%;
 
@@ -132,8 +132,8 @@ footer nav ul li {
 }
 
 .card {
-  background: #6e5a8e;
-  color: #2a1e35;
+  background: #663162;
+  color: #14091f;
 
   width: 40rem;
   padding-bottom: 2rem;
@@ -159,7 +159,7 @@ footer nav ul li {
 }
 
 .form-contacto {
-  background-color: #6e5a8e;
+  background-color: #e2d6fd;
   color: #2a1e35;
   width: 100%;
   max-width: 50rem;
@@ -219,7 +219,7 @@ footer nav ul li {
 }
 
 .btn:hover {
-  background-color: #fcbf49;
+  background-color: #221463;
   transform: scale(1.05);
   transition: all 0.3s ease;
 }
@@ -228,13 +228,13 @@ footer nav ul li {
   background-image: url("./img/fondo-papercraft.jpg");
   background-size: cover;
   background-position: center;
-  color: #f5f0e6;
+  color: #1d115f;
   text-align: center;
   padding: 6rem 2rem;
 }
 
 .testimonios {
-  background-color: #a89cc8;
+  background-color: #dcd6fd;
   color: #2a1e35;
   padding: 4rem;
   text-align: center;
