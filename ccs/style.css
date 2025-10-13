@@ -33,6 +33,11 @@ main {
   align-items: center;
 }
 
+section {
+  margin: 4rem 0;
+  padding: 2rem 0;
+}
+
 h1 {
   color: #ffd166;
   font-size: 3rem;
@@ -199,5 +204,52 @@ footer nav ul li {
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+}
+
+/*------------------------------------------- */
+/*               NUEVAS MEJORAS              */
+/*------------------------------------------- */
+
+.logo-img {
+  max-width: 120px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+.btn:hover {
+  background-color: #fcbf49;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.hero {
+  background-image: url("./img/fondo-papercraft.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #f5f0e6;
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.testimonios {
+  background-color: #a89cc8;
+  color: #2a1e35;
+  padding: 4rem;
+  text-align: center;
+  border-radius: 1rem;
+}
+
+.card {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
