@@ -13,7 +13,6 @@ body {
   font-family: "Poppins", sans-serif;
   line-height: 1.5;
   font-size: 1.6rem;
-
   background: #7c4578;
   color: #ebd3df;
 
@@ -83,10 +82,26 @@ footer {
 .header-nav ul li a {
   text-decoration: none;
   font-size: 3rem;
-
   color: inherit;
   display: inline-block;
   padding: 2rem;
+}
+
+.carrito-icono {
+  font-size: 3rem;
+  color: inherit;
+  text-decoration: none;
+  padding: 2rem;
+}
+
+#contador-carrito {
+  background-color: #fcff66;
+  color: #6b379c;
+  border-radius: 50%;
+  padding: 0.2rem 0.6rem;
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-left: 0.5rem;
 }
 
 .header-nav {
@@ -101,12 +116,32 @@ footer {
   margin: 2rem;
 }
 
+/* Footer */
+footer nav ul {
+  list-style: none; /* quita las viñetas */
+  padding: 0;
+  margin: 0;
+  display: flex; /* los pone en fila */
+  gap: 1rem; /* espacio entre los ítems */
+}
+
 footer nav ul li {
   padding: 1rem;
 }
 
+footer nav ul li a {
+  text-decoration: none;
+  color: inherit; /* mantiene el color del footer */
+  font-size: 1.6rem;
+}
+
+footer nav ul li a:hover {
+  color: #fcff66;
+  text-decoration: underline;
+}
+
 /*------------------------------------------- */
-/*                      HOME                  */
+/* HOME */
 /*------------------------------------------- */
 .titulo-home {
   margin: 3rem 0;
@@ -129,6 +164,9 @@ footer nav ul li {
   justify-content: center;
   flex-wrap: wrap;
   gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
 }
 
 .card {
@@ -152,7 +190,7 @@ footer nav ul li {
 }
 
 /*------------------------------------------- */
-/*                    CONTACTO              */
+/* CONTACTO */
 /*------------------------------------------- */
 .titulo-contacto {
   margin: 2rem 0;
@@ -186,7 +224,7 @@ footer nav ul li {
 }
 
 /*------------------------------------------- */
-/*                     MEDIA                 */
+/* MEDIA */
 /*------------------------------------------- */
 @media (max-width: 768px) {
   header,
@@ -195,7 +233,8 @@ footer nav ul li {
     flex-direction: column;
     align-items: center;
   }
-  header .div-logo,
+
+  header .div-log,
   .header-nav {
     margin: 0;
   }
@@ -208,9 +247,8 @@ footer nav ul li {
 }
 
 /*------------------------------------------- */
-/*               NUEVAS MEJORAS              */
+/* NUEVAS MEJORAS */
 /*------------------------------------------- */
-
 .logo-img {
   max-width: 120px;
   height: auto;
@@ -241,15 +279,34 @@ footer nav ul li {
   border-radius: 1rem;
 }
 
-.card {
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeIn 0.8s ease forwards;
-}
-
 @keyframes fadeIn {
   to {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* BOTONES DE CARRITO */
+.btn-eliminar-carrito {
+  background-color: #e2d6fd; /* lila claro */
+  border: 2px solid #8266ff; /* violeta claro */
+  color: #2a1e35; /* texto oscuro */
+  transition: all 0.3s ease;
+}
+
+.btn-eliminar-carrito:hover {
+  background-color: #cbb8f9; /* lila más intenso */
+  transform: scale(1.05);
+}
+
+.btn-vaciar-carrito {
+  background-color: #fcff66; /* amarillo de tu paleta */
+  border: 2px solid #d89e00; /* borde dorado */
+  color: #6b379c; /* violeta oscuro para contraste */
+  transition: all 0.3s ease;
+}
+
+.btn-vaciar-carrito:hover {
+  background-color: #e0aa24; /* amarillo más oscuro */
+  transform: scale(1.05);
 }

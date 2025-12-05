@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../ccs/style.css" />
+    <title>Tienda de papercraft</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-log">
+        <a class="logo" href="../index.html">
+          <img src="../img/logo.png" alt="Logo Tiburpaper" class="logo-img"
+        /></a>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Carrito de compras</h1>
+      <section id="contenedor-carrito">
+        <!--Productos del carrito-->
+      </section>
+      <div class="acciones-carrito" id="acciones-carrito">
+        <!--Botones de eliminar y finalizar compra se agregan desed js -->
+      </div>
+      <section id="resumen_carrito">
+        <!--aca ira el resumen del carrito-->
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Sitio realizado por Jobt</p>
+      <nav>
+        <ul>
+          <li>
+            <a
+              href="https://www.instagram.com/tibur_paper?igsh=MzJvemM2bmp5aDV0"
+              target="_blank"
+              ><i class="fab fa-instagram"></i>Instagram</a
+            >
+          </li>
+          <li>
+            <a href="#"><i class="fab fa-whatsapp"></i> Whatsapp</a>
+          </li>
+          <li>
+            <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <script type="module" src="../js/carrito.js"></script>
+  </body>
+</html>

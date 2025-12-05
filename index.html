@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,12 +19,19 @@
   <body>
     <header>
       <div class="div-log">
-        <a class="logo" href="./index.html"> <img src="./img/logo.png" /></a>
+        <a class="logo" href="./index.html">
+          <img src="./img/logo.png" alt="Logo Tiburpaper" class="logo-img"
+        /></a>
       </div>
       <nav class="header-nav">
         <ul>
           <li><a href="./index.html">Inicio</a></li>
           <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
@@ -40,61 +47,14 @@
         <h2 class="titulo-productos">
           Explorá nuestros productos personalizados y pedidos especiales
         </h2>
-        <div class="contenedor-tarjetas">
-          <article class="card">
-            <img src="./img/imagen1.png" alt="Mewtwo" />
-            <h3>Mewtwo</h3>
-            <p>Precio: $12000</p>
-            <button class="btn">Agregar al carrito</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/imagen2.png" alt="Baby Yoda" />
-            <h3>Baby Yoda</h3>
-            <p>Precio: $12000</p>
-            <button class="btn">Agregar al carrito</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/imagen3.png" alt="Agapornis" />
-            <h3>Agapornis</h3>
-            <p>Precio: $9500</p>
-            <button class="btn">Agregar al carrito</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/imagen4.png" alt="Cabeza de lobo" />
-            <h3>Cabeza de lobo</h3>
-            <p>Precio: $11000</p>
-            <button class="btn">Agregar al carrito</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/imagen5.png" alt="Picachu" />
-            <h3>Picachu</h3>
-            <p>Precio: $13000</p>
-            <button class="btn">Agregar al carrito</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/imagen6.png" alt="C-3PO" />
-            <h3>C-3PO</h3>
-            <p>Precio: $8000</p>
-            <button class="btn">Agregar al carrito</button>
-          </article>
-
-          <article class="card">
-            <img src="./img/imagen7.png" alt="Santa Claus" />
-            <h3>Santa Claus</h3>
-            <p>Precio: $10000</p>
-            <button class="btn">Agregar al carrito</button>
-          </article>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+          <!--los productos vienen desde index.js-->
         </div>
       </section>
     </main>
 
     <footer>
-      <p>Sitio realizado por Jobt para Pre-entrega</p>
+      <p>Sitio realizado por Jobt</p>
       <nav>
         <ul>
           <li>
@@ -113,5 +73,6 @@
         </ul>
       </nav>
     </footer>
+    <script type="module" src="./js/index.js"></script>
   </body>
 </html>

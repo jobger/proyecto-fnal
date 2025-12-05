@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,21 +10,29 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../ccs/style.css" />
-    <title>Tienda de papercraft</title>
+    <title>Contacto - Tiburpaper</title>
   </head>
 
   <body>
     <header>
       <div class="div-log">
-        <a class="logo" href="../index.html"> <img src="../img/logo.png" /></a>
+        <a class="logo" href="../index.html">
+          <img src="../img/logo.png" alt="Logo Tiburpaper" class="logo-img" />
+        </a>
       </div>
       <nav class="header-nav">
         <ul>
           <li><a href="../index.html">Inicio</a></li>
           <li><a href="./contacto.html">Contacto</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
+
     <main>
       <h1 class="titulo-contacto">Contactanos</h1>
       <form
@@ -33,19 +41,19 @@
         method="POST"
       >
         <div class="grupo-input">
-          <label>Your email: </label>
-          <input type="email" name="email" />
+          <label for="correo">Correo:</label>
+          <input type="email" id="correo" name="email" required />
         </div>
         <div class="grupo-input">
-          <label> Your message: </label>
-          <textarea name="message"></textarea>
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="message" rows="5" required></textarea>
         </div>
-        <!-- your other form fields go here -->
-        <button type="submit">Send</button>
+        <button type="submit" class="btn">Enviar</button>
       </form>
     </main>
+
     <footer>
-      <p>Sitio realizado por Jobt para Pre-entrega</p>
+      <p>Sitio realizado por Jobt</p>
       <nav>
         <ul>
           <li>
@@ -55,10 +63,11 @@
               >Instagram</a
             >
           </li>
-          <li>Whatsapp</li>
-          <li>Facebook</li>
+          <li><a href="#">Whatsapp</a></li>
+          <li><a href="#">Facebook</a></li>
         </ul>
       </nav>
     </footer>
+    <script src="../js/contacto.js" type="module"></script>
   </body>
 </html>
